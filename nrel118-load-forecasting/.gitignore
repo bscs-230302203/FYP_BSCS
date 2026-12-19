@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Large / regenerable artefacts (re-create by running the pipeline)
+models/
+*.keras
+*.h5
+*.pkl
+
+# Raw data (download separately, see README)
+data/
+118-Bus/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
